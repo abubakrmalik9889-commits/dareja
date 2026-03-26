@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dune: #ffffff;
+  --atlas: #000000;
+  --saffron: #000000;
+  --cedar: #000000;
+  --white: #ffffff;
+  --sidebar-w: 260px;
+}
+
+html.dark {
+  --dune: #1a1a1a;
+  --atlas: #ffffff;
+  --saffron: #ffffff;
+  --cedar: #ffffff;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --sidebar-w: 0;
+  }
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--dune);
+  color: var(--atlas);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+.gradient-mesh {
+  background: radial-gradient(at 100% 0%, hsla(45, 100%, 93%, 1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(38, 48%, 88%, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(163, 56%, 27%, 0.05) 0px, transparent 50%);
+}
+
+html.dark .gradient-mesh {
+  background: radial-gradient(at 100% 0%, hsla(45, 100%, 20%, 0.3) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(163, 56%, 27%, 0.2) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(163, 56%, 27%, 0.1) 0px, transparent 50%);
+}
+
+.card-blur {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+html.dark .card-blur {
+  background: rgba(26, 22, 18, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(245, 245, 245, 0.1);
+}
+
+.rtl {
+  direction: rtl;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.2);
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(245, 245, 245, 0.1);
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 245, 245, 0.2);
+}

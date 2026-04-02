@@ -1,7 +1,1 @@
-{
-  "/login/page": "app/login/page.js",
-  "/page": "app/page.js",
-  "/localize/page": "app/localize/page.js",
-  "/marketing/page": "app/marketing/page.js",
-  "/agents/page": "app/agents/page.js"
-}
+{}

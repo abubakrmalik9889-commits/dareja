@@ -1,13 +1,7 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
-  "/agents/page": "app/agents/page.js",
-  "/analytics/page": "app/analytics/page.js",
-  "/localize/page": "app/localize/page.js",
-  "/billing/page": "app/billing/page.js",
-  "/marketing/page": "app/marketing/page.js",
-  "/settings/page": "app/settings/page.js",
-  "/page": "app/page.js",
   "/login/page": "app/login/page.js",
-  "/webhooks/page": "app/webhooks/page.js",
-  "/signup/page": "app/signup/page.js"
+  "/page": "app/page.js",
+  "/localize/page": "app/localize/page.js",
+  "/marketing/page": "app/marketing/page.js",
+  "/agents/page": "app/agents/page.js"
 }
